@@ -24,6 +24,15 @@ body {
   border-radius: 20px;
   border: 1px solid var(--gray-950);
   gap: 24px;
+  box-shadow: 8px 8px 0px var(--gray-950);
+}
+
+.blog-card:hover {
+  box-shadow: 4px 4px 0px var(--gray-950);
+}
+
+.blog-card:hover h2 {
+  color: var(--yellow);
 }
 
 img .yellow-img {
